@@ -4,10 +4,10 @@ import { useState, useEffect, lazy, Suspense } from "react";
 import IntroScreen from "./components/IntroScreen";
 import Navbar from "./components/Navbar";
 import PersistentReactor from "./components/PersistentReactor";
+import TextAnimations from "./components/TextAnimations";
 
 import "./App.css";
 
-// Lazy-loaded pages
 const Home = lazy(() => import("./pages/Home"));
 const About = lazy(() => import("./pages/About"));
 const Services = lazy(() => import("./pages/Services"));
@@ -42,6 +42,8 @@ function MainExperience() {
           <Discover />
           <Projects />
           <Contact />
+
+          <TextAnimations />
         </Suspense>
       </main>
     </div>

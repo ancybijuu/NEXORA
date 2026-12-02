@@ -1,16 +1,107 @@
-# React + Vite
+# NEXORA – Beyond Ordinary 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**An immersive 3D web experience built with React and Three.js.**
 
-Currently, two official plugins are available:
+NEXORA is a modern, interactive 3D website designed to explore futuristic technology through immersive visuals, smooth animations, and an engaging user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌌 Overview
 
-## React Compiler
+NEXORA brings together creative web design and 3D technology to deliver a visually engaging digital experience. Featuring a persistent animated reactor, interactive components, and smooth page transitions, the project explores the possibilities of modern frontend development.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🎬 Cinematic introduction screen
+- ⚛️ Interactive 3D reactor experience
+- 🌐 Persistent animated 3D background
+- 🎨 Modern futuristic UI design
+- 🔄 Smooth page transitions and animations
+- 🧩 Interactive technology and component sections
+- 📱 Responsive user interface
+- 🚀 Multi-page navigation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Three.js
+- React Three Fiber
+- React Three Drei
+- GSAP
+- Lucide React
+- Vite
+
+## 📂 Project Structure
+
+```text
+NEXORA/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ancybijuu/NEXORA.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd NEXORA
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Open in your browser
+
+Visit the local URL provided by Vite, usually:
+
+```text
+http://localhost:5173/
+```
+
+## 🎯 Project Goals
+
+- Explore 3D web development using Three.js.
+- Improve React component architecture.
+- Create engaging and interactive user experiences.
+- Learn advanced animations and transitions.
+- Build a modern, futuristic website.
+
+## 👩‍💻 Developer
+
+**Ancy Biju U.**
+
+Python Full Stack Developer | React.js Enthusiast
+
+- GitHub: [@ancybijuu](https://github.com/ancybijuu)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+**NEXORA – Beyond Ordinary.**

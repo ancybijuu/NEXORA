@@ -35,17 +35,16 @@ function MainExperience() {
       <Navbar />
 
       <main className="page-content">
-        <Suspense fallback={<PageLoader />}>
-          <Home />
-          <About />
-          <Services />
-          <Discover />
-          <Projects />
-          <Contact />
-
-          <TextAnimations />
-        </Suspense>
-      </main>
+      <Suspense fallback={<PageLoader />}>
+        <Home />
+        <About />
+        <Services />
+        <Discover />
+        <Projects />
+        <Contact />
+        <TextAnimations />
+      </Suspense>
+    </main>
     </div>
   );
 }
